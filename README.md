@@ -1,4 +1,4 @@
-# DompetKu — Aplikasi Manajemen Keuangan Pribadi
+# DompetKu, Aplikasi Manajemen Keuangan Pribadi
 
 **DompetKu** adalah aplikasi web manajemen keuangan pribadi berbasis **Laravel 13** yang membantu pengguna mencatat pemasukan dan pengeluaran harian, mengelompokkan transaksi ke dalam kategori khusus, memantau arus kas melalui grafik interaktif, serta menetapkan batas anggaran (*budgeting*) bulanan.
 
